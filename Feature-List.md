@@ -1,0 +1,1 @@
+Jungle the Amazon clone allows a user to purchase a variety of products from the marketplace.
