@@ -1,0 +1,1 @@
+Jungle is an Amazon clone, feel free to check the links to read details.
