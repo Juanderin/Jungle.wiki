@@ -1,4 +1,5 @@
-     {
+```js 
+  {
     entities: {
       users: {
         1: {
@@ -75,3 +76,4 @@
       },
       session: { currentUserId: 2 }
     }
+```
