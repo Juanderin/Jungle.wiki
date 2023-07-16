@@ -1,4 +1,4 @@
-`Users`
+## `Users`
  
 |  `column_name`  | `data_type`|  `details`
 |---------------|----------|----------------------------|
@@ -15,3 +15,50 @@
 * index on `session_token, unique true`
 * `has_many items`
 * `has_many reviews`
+
+## `cart`
+
+| column_name | data_type | details               |
+|-------------|-----------|-----------------------|
+| id          | bigint    | not null, primary_key |
+| item_id     | bigint    | not null              |
+| user_id     | bigint    | not null              |
+| quantity    | integer   | not null              |
+| `created_at`    | datetime | not null           |
+| `updated_at`    | datetime | not null           |
+
+* `belongs_to user`
+* `belongs_to items`
+
+## `items`
+
+| column_name | data_type | details               |
+|-------------|-----------|-----------------------|
+| id          | bigint    | not null, primary_key |
+| name        | string    | not null              |
+| price       | float     | not null              |
+| category    | string    | not null              |
+| description | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+`has_many reviews`
+
+## `Reviews`
+
+| column_name | data_type | details               |
+|-------------|-----------|-----------------------|
+| id          | bigint    | not null, primary_key |
+| title       | string    | not null              |
+| body        | string    | not null              |
+| rating      | float     | not null              |
+| user_id     | integer   | not null              |
+| item_id     | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* `belongs_to user`
+* `belongs_to item`
+
+
+
