@@ -4,14 +4,14 @@
       users: {
         1: {
           id: 1,
-          username: "john_doe",
+          username: "John Doe",
           email: "john@example.com",
           password: "**********",
           session_token: "**********"
         },
         2: {
           id: 2,
-          username: "jane_smith",
+          username: "Jane Smith",
           email: "jane@example.com",
           password: "**********",
           session_token: "**********"
