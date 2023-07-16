@@ -1,6 +1,6 @@
      {
     entities: {
-      Users: {
+      users: {
         1: {
           id: 1,
           username: "john_doe",
@@ -46,7 +46,7 @@
           description: "Great for desktop or even laptops!"
         }
       },
-      Reviews: {
+      reviews: {
         1: {
           id: 1,
           title: "Fine product, didn't last long",
