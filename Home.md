@@ -4,4 +4,4 @@ Jungle is an Amazon clone, feel free to click the links to read details.
 
 [Schema](Schema)
 
-[Sample State](Sample State)
+[Sample State](Sample-State)
