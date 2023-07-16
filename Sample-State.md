@@ -69,10 +69,10 @@
     ui: {
         loading: true/false,
         modal: true/false
-      },
-      errors: {
-        login: ["Password must be a least 6 characters in length"],
-      },
-      session: { currentUserId: 2 }
-    }
+     },
+     errors: {
+       login: ["Password must be a least 6 characters in length"],
+    },
+    session: { currentUserId: 2 }
+ }
 ```
