@@ -26,6 +26,6 @@
 ## `reviews`
 * `GET api/items/item_id/reviews`  - get reviews for a particular item
 * `POST /api/items/item_id/reviews` - add a review for a particular item
-* `PATCH /api/reviews/review_id` -edit a review 
-* `DELETE /api/reviews/review_id` -delete a review
+* `PATCH /api/reviews/review_id` - edit a review 
+* `DELETE /api/reviews/review_id` - delete a review
 
