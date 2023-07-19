@@ -1,4 +1,4 @@
-Jungle is an Amazon clone, feel free to click the links to read details.
+Jungle is an Amazon clone, feel free to click the links for more details.
 
 [Feature List](Feature-List)
 
