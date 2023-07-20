@@ -2,12 +2,14 @@ Jungle is an Amazon clone, feel free to click the links for more details.
 
 # Jungle Design Docs
 
-[Feature List](Feature-List)
+[Jungle Live](Jungle-Live)
 
-[Schema](Schema)
+* [Feature List](Feature-List)
 
-[Sample State](Sample-State)
+* [Schema](Schema)
 
-[Frontend Routes](Frontend-Routes)
+* [Sample State](Sample-State)
 
-[Backend Routes](Backend-Routes)
+* [Frontend Routes](Frontend-Routes)
+
+* [Backend Routes](Backend-Routes)
