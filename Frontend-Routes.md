@@ -2,19 +2,19 @@
   * `Splash`
 * `/login`
   * `SessionForm`
-* `/signup/`
+* `/signup`
   * `SessionForm`
 * `/items`
-  * `Items Index`
-* `/items/item_id`
-  * `Item Show`
-* `/reviews/item_id`
-  * `Item Review Show`
-* `/review/review_id`
-  * `Review Show`
-* `/review/review_id/edit`
-  * `Review Form`
-* `/users_id/cart`
-  * `Cart Show`
-* `/cart/cart_id/edit`
+  * `ItemsIndex`
+* `/itemId`
+  * `ItemShow`
+* `/reviews/itemId`
+  * `ItemReviewShow`
+* `/reviewId`
+  * `ReviewShow`
+* `reviewId/edit`
+  * `ReviewForm`
+* `/usersId/cart`
+  * `CartShow`
+* `/cartId/edit`
   * `Cart Form`
