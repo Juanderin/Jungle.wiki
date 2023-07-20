@@ -20,15 +20,15 @@
 * `GET /api/cart/cart_id` - returns a specific users cart 
 * `POST /api/cart/` - adds an item to the cart
 * `PATCH /api/cart/cart_id` - edit an item in the cart 
-* `DELETE /api/cart/item_id` - delete an item in the cart 
+* `DELETE /api/cart/cart_id` - delete an item in the cart 
 
 
 ## `reviews`
-* `GET api/reviews/review_id`  - get reviews for a particular item
 * `POST /api/reviews` - add a review for a particular item
 * `PATCH /api/reviews/review_id` - edit a review 
 * `DELETE /api/reviews/review_id` - delete a review
 
 ## `items`
-`GET api/items/items_id`
+`GET /api/items` - index show page for items
+`GET /api/items/items_id` - show page for particular item
 
