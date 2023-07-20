@@ -17,4 +17,4 @@
 * `/usersId/cart`
   * `CartShow`
 * `/cartId/edit`
-  * `Cart Form`
+  * `CartForm`
