@@ -29,6 +29,8 @@
 
 * `belongs_to user`
 * `belongs_to items`
+* `foreign_key from cart to item table`
+* `foreign_key from cart to user table`
 
 ## `items`
 
@@ -38,11 +40,12 @@
 | name        | string    | not null              |
 | price       | float     | not null              |
 | category    | string    | not null              |
-| description | string    | not null              |
+| description | text      | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
 `has_many reviews`
+
 
 ## `Reviews`
 
@@ -50,7 +53,7 @@
 |-------------|-----------|-----------------------|
 | id          | bigint    | not null, primary_key |
 | title       | string    | not null              |
-| body        | string    | not null              |
+| body        | text      | not null              |
 | rating      | float     | not null              |
 | user_id     | integer   | not null              |
 | item_id     | integer   | not null              |
@@ -59,6 +62,8 @@
 
 * `belongs_to user`
 * `belongs_to item`
+* `foreign_key from reviews to user table`
+* `foreign_key from reviews to item table`
 
 
 
