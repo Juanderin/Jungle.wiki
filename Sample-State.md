@@ -6,15 +6,11 @@
           id: 1,
           username: "John Doe",
           email: "john@example.com",
-          password: "**********",
-          sessionToken: "**********"
         },
         2: {
           id: 2,
           username: "Jane Smith",
           email: "jane@example.com",
-          password: "**********",
-          sessionToken: "**********"
         }
       },
       cart: {
