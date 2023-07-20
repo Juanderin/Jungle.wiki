@@ -8,13 +8,6 @@
   * `ItemsIndex`
 * `/itemId`
   * `ItemShow`
-* `/reviews/itemId`
-  * `ItemReviewShow`
-* `/reviewId`
-  * `ReviewShow`
-* `reviewId/edit`
-  * `ReviewForm`
+  * `ReviewIndex`
 * `/usersId/cart`
   * `CartShow`
-* `/cartId/edit`
-  * `CartForm`
