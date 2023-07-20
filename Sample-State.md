@@ -7,27 +7,27 @@
           username: "John Doe",
           email: "john@example.com",
           password: "**********",
-          session_token: "**********"
+          sessionToken: "**********"
         },
         2: {
           id: 2,
           username: "Jane Smith",
           email: "jane@example.com",
           password: "**********",
-          session_token: "**********"
+          sessionToken: "**********"
         }
       },
       cart: {
         1: {
           id: 1,
-          item_id: 1,
-          user_id: 1,
+          itemId: 1,
+          userId: 1,
           quantity: 2
         },
         2: {
           id: 2,
-          item_id: 2,
-          user_id: 1,
+          itemId: 2,
+          userId: 1,
           quantity: 1
         }
       },
@@ -53,16 +53,16 @@
           title: "Fine product, didn't last long",
           body: "Tire pump was good at first then slowly wore down, not working anymore",
           rating: 2.5,
-          user_id: 1,
-          item_id: 1
+          userId: 1,
+          itemId: 1
         },
         2: {
           id: 2,
           title: "Great Mouse!",
           body: "Use it at my job, excellent for productivity",
           rating: 4,
-          user_id: 2,
-          item_id: 2
+          useId: 2,
+          itemId: 2
         }
       }
     },
