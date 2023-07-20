@@ -1,5 +1,7 @@
 Jungle is an Amazon clone, feel free to click the links for more details.
 
+# Jungle Design Docs
+
 [Feature List](Feature-List)
 
 [Schema](Schema)
